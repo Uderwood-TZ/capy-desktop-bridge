@@ -1,0 +1,12 @@
+{
+  "name": "capy",
+  "version": "0.1.0",
+  "description": "Experimental Capy desktop bridge with strict DeepSeek V4.1 Flash 1214 free-route, Max reasoning and Ultrafast speed verification.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Capy",
+    "shortDescription": "Strict DeepSeek Free · Max · Ultrafast"
+  }
+}

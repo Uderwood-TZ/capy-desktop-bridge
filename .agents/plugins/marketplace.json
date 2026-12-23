@@ -1,0 +1,12 @@
+{
+  "name": "capy-desktop-bridge",
+  "interface": {"displayName": "Capy Desktop Bridge"},
+  "plugins": [
+    {
+      "name": "capy",
+      "source": {"source": "local", "path": "./plugins/capy"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Developer Tools"
+    }
+  ]
+}
