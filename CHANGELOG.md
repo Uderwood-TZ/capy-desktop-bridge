@@ -1,5 +1,10 @@
 # Changelog
 
+### Documentation · 2026-12-25
+
+- Added a project banner, direct links to setup and tools, and a worked Codex prompt. The Chinese overview covers the default workflow.
+- Put the required model, billing route, reasoning level and speed next to the first status check. The experimental label records the remaining gap in live inference testing.
+
 ## 0.1.0 (experimental)
 
 - Added a portable Windows Codex marketplace and a local MCP bridge for the official Capy desktop app.

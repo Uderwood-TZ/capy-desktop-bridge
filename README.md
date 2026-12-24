@@ -1,26 +1,21 @@
 <div align="center">
 
-# Capy Desktop Bridge
+<img src="assets/hero.svg" alt="Capy Desktop Bridge" width="100%" />
 
-### A strict DeepSeek model gate for local Codex workflows.
+[![Release v0.1.0](https://img.shields.io/badge/release-v0.1.0_experimental-bf5929?style=flat-square)](https://github.com/Uderwood-TZ/capy-desktop-bridge/releases/tag/v0.1.0) [![Windows](https://img.shields.io/badge/Windows-local-1672AE?style=flat-square)](#quick-start) [![MCP](https://img.shields.io/badge/MCP-stdio-46556C?style=flat-square)](https://modelcontextprotocol.io/) [![MIT license](https://img.shields.io/badge/license-MIT-4C596A?style=flat-square)](LICENSE)
 
-**DeepSeek V4.1 Flash 1214 · Free with ads · Max · Ultrafast**
-
-[![Release](https://img.shields.io/badge/release-v0.1.0_experimental-f59e0b?style=flat-square)](CHANGELOG.md)
-[![MCP](https://img.shields.io/badge/MCP-stdio-3466ec?style=flat-square)](https://modelcontextprotocol.io/)
-[![Windows](https://img.shields.io/badge/Windows-isolated_desktop-0078D4?style=flat-square)](#quick-start)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
-[![License](https://img.shields.io/badge/license-MIT-555?style=flat-square)](LICENSE)
-
-[Quick start](#quick-start) · [Fixed model policy](#fixed-model-policy) · [Tools](#tools) · [Verification](#verification) · [Changelog](CHANGELOG.md)
+[Quick start](#quick-start) &nbsp;·&nbsp; [Tools](#tools) &nbsp;·&nbsp; [Model policy](#fixed-model-policy) &nbsp;·&nbsp; [Changelog](CHANGELOG.md) &nbsp;·&nbsp; [中文](#中文简介)
 
 </div>
 
----
+**`@Capy`** checks which DeepSeek model Capy Desktop will actually run. The bridge requires the ad-supported **V4.1 Flash 1214** entry, **Max** reasoning and **Ultrafast** speed before it submits a prompt.
 
-Capy Desktop Bridge is an experimental MCP plugin for Codex that checks the official local Capy Desktop app and prepares tasks exclusively for the specified ad-supported DeepSeek model. The local control process uses an isolated Windows desktop and Capy's existing account session.
+> `@Capy` Check whether the free DeepSeek route is available on this account. Report the selected model, reasoning and speed.
 
-> **Experimental status.** The official client currently rejects the free route in the tested account's region. The bridge has been tested to return that denial before it submits a prompt. Successful end-to-end inference on an eligible free route still needs verification.
+Start with `status`. If Capy rejects the free route, the bridge returns the reason before sending your question.
+
+> [!IMPORTANT]
+> **Experimental.** The tested account received a regional denial. Four Codex clients verified the rejection path. A successful response on an eligible free route still needs verification.
 
 ## Fixed model policy
 
@@ -79,7 +74,7 @@ The queue is shared across independent MCP clients. Each job has its own results
 To set a custom results location and direct MCP registration:
 
 ```powershell
-python register.py --output-root "D:\Capy-Bridge"
+python register.py --output-root (Join-Path $env:LOCALAPPDATA "Capy-Bridge")
 ```
 
 The bridge does not embed account credentials, modify account billing, change networking settings or modify Capy itself. It inspects the official app's visible controls and uses only its local loopback development interface. This is an independent project with no Capy or OpenAI affiliation.
@@ -97,3 +92,11 @@ The initial test run passed five policy and queue regression tests plus four con
 ## License
 
 [MIT](LICENSE).
+
+## 中文简介
+
+先用 `@Capy` 调用 `status` 核对免费模型是否可用。当前测试覆盖了客户端拒绝该线路时的处理流程，尚未验证符合条件的账号能否拿到完整回答。
+
+---
+
+[Back to quick start](#quick-start) &nbsp;·&nbsp; [Release notes](https://github.com/Uderwood-TZ/capy-desktop-bridge/releases) &nbsp;·&nbsp; [Report an issue](https://github.com/Uderwood-TZ/capy-desktop-bridge/issues/new)
