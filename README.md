@@ -17,6 +17,10 @@ Start with `status`. If Capy rejects the free route, the bridge returns the reas
 > [!IMPORTANT]
 > **Experimental.** The tested account received a regional denial. Four Codex clients verified the rejection path. A successful response on an eligible free route still needs verification.
 
+**Related projects** &nbsp;·&nbsp; [Example and setup](https://uderwood-tz.github.io/codex-bridges/projects/capy-desktop/) &nbsp;·&nbsp; [All 11 plugins](https://uderwood-tz.github.io/codex-bridges/#marketplace)
+
+Try [DeepSeek](https://github.com/Uderwood-TZ/deepseek-web-bridge) for browser research or [OpenAI Personal](https://github.com/Uderwood-TZ/openai-personal-bridge) for per-request model and reasoning choices with your own API key.
+
 ## Fixed model policy
 
 | Setting | Required value |
@@ -94,6 +98,8 @@ The initial test run passed five policy and queue regression tests plus four con
 [MIT](LICENSE).
 
 ## 中文简介
+
+用 [DeepSeek](https://github.com/Uderwood-TZ/deepseek-web-bridge) 做网页检索，或通过 [OpenAI Personal](https://github.com/Uderwood-TZ/openai-personal-bridge) 使用自己的 API 密钥，逐次选择模型与推理强度。 [查看示例](https://uderwood-tz.github.io/codex-bridges/projects/capy-desktop/#zh) · [中文插件目录](https://uderwood-tz.github.io/codex-bridges/zh/#marketplace)
 
 先用 `@Capy` 调用 `status` 核对免费模型是否可用。当前测试覆盖了客户端拒绝该线路时的处理流程，尚未验证符合条件的账号能否拿到完整回答。
 
